@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useCallback } from "react";
+import { useState, useCallback, useEffect, useRef } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Smile, Meh, Frown, Heart, Zap, CloudLightning, Thermometer, Loader2, MapPin, X, Sparkles } from "lucide-react";
 import { saveDiaryEntry, fetchWeather } from "@/app/actions/diary";
@@ -265,10 +265,30 @@ function MediaUpload({
   onUpload: (urls: string[]) => void;
   onRemove: (url: string) => void;
 }) {
+  const blobUrlsRef = useRef<Set<string>>(new Set());
+
+  useEffect(() => {
+    return () => {
+      blobUrlsRef.current.forEach((url) => URL.revokeObjectURL(url));
+    };
+  }, []);
+
+  const handleRemove = (url: string) => {
+    if (blobUrlsRef.current.has(url)) {
+      URL.revokeObjectURL(url);
+      blobUrlsRef.current.delete(url);
+    }
+    onRemove(url);
+  };
+
   const handleFileChange = async (e: React.ChangeEvent<HTMLInputElement>) => {
     const files = e.target.files;
     if (!files || files.length === 0) return;
-    const urls = Array.from(files).map((file) => URL.createObjectURL(file));
+    const urls = Array.from(files).map((file) => {
+      const url = URL.createObjectURL(file);
+      blobUrlsRef.current.add(url);
+      return url;
+    });
     onUpload(urls);
   };
 
@@ -297,7 +317,7 @@ function MediaUpload({
                 className="w-full h-24 object-cover rounded-xl"
               />
               <button
-                onClick={() => onRemove(url)}
+                onClick={() => handleRemove(url)}
                 className="absolute top-1 right-1 p-1 bg-black/50 rounded-full text-white opacity-0 group-hover:opacity-100 transition-opacity"
               >
                 <X className="w-3 h-3" />
