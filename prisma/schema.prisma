@@ -1,0 +1,29 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model DiaryEntry {
+  id         String   @id @default(cuid())
+  date       DateTime @unique
+  mood       String
+  moodScore  Int
+  moodColor  String
+  weather    Json?
+  content    String   @db.Text
+  mediaUrls  String[]
+  aiMessage  String?
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+}
+
+model PushSubscription {
+  id           String   @id @default(cuid())
+  endpoint     String   @unique
+  subscription String   @db.Text
+  createdAt    DateTime @default(now())
+}
