@@ -2,13 +2,15 @@ import { NextRequest, NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import webpush from "web-push";
 
-function setupVapid() {
-  const publicKey = process.env.NEXT_PUBLIC_VAPID_PUBLIC_KEY || "";
-  const privateKey = process.env.VAPID_PRIVATE_KEY || "";
-  const subject = process.env.VAPID_SUBJECT || "mailto:admin@example.com";
-  if (publicKey && privateKey) {
-    webpush.setVapidDetails(subject, publicKey, privateKey);
+function setupVapid(): boolean {
+  const publicKey = process.env.NEXT_PUBLIC_VAPID_PUBLIC_KEY;
+  const privateKey = process.env.VAPID_PRIVATE_KEY;
+  const subject = process.env.VAPID_SUBJECT;
+  if (!publicKey || !privateKey || !subject) {
+    return false;
   }
+  webpush.setVapidDetails(subject, publicKey, privateKey);
+  return true;
 }
 
 export async function GET(req: NextRequest) {
@@ -30,7 +32,12 @@ export async function GET(req: NextRequest) {
 
   const subscriptions = await prisma.pushSubscription.findMany();
 
-  setupVapid();
+  if (!setupVapid()) {
+    return NextResponse.json(
+      { error: "VAPID configuration missing" },
+      { status: 500 }
+    );
+  }
 
   const payload = JSON.stringify({
     title: "📔 Nhật ký của bạn đang chờ!",
