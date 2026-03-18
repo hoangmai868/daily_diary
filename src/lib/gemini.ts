@@ -14,7 +14,9 @@ export async function getEmpathyMessage(mood: string, content: string): Promise<
 
   try {
     const model = genAI.getGenerativeModel({ model: "gemini-1.5-flash" });
-    const prompt = `Người dùng đang viết nhật ký với tâm trạng "${mood}" và nội dung: "${content.slice(0, 200)}". 
+    const safeMood = mood.replace(/[^\p{L}\p{N}\s]/gu, "").slice(0, 50);
+    const safeContent = content.replace(/[^\p{L}\p{N}\s.,!?]/gu, "").slice(0, 200);
+    const prompt = `Người dùng đang viết nhật ký với tâm trạng ${safeMood} và nội dung: ${safeContent}. 
     Hãy viết một câu phản hồi quan tâm (Empathy Message) ngắn gọn (1-2 câu), ấm áp, tiếng Việt, như một người bạn thân đang an ủi. 
     Không dùng dấu ngoặc kép. Chỉ trả về câu phản hồi, không giải thích thêm.`;
 

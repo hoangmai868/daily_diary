@@ -28,6 +28,7 @@ export default function DailyCheckIn() {
   const [mediaUrls, setMediaUrls] = useState<string[]>([]);
   const [weather, setWeather] = useState<WeatherData | null>(null);
   const [loadingWeather, setLoadingWeather] = useState(false);
+  const [weatherError, setWeatherError] = useState<string | null>(null);
   const [saving, setSaving] = useState(false);
   const [aiMessage, setAiMessage] = useState<string | null>(null);
   const [saved, setSaved] = useState(false);
@@ -36,14 +37,19 @@ export default function DailyCheckIn() {
 
   const handleGetWeather = useCallback(async () => {
     setLoadingWeather(true);
+    setWeatherError(null);
     try {
       const position = await new Promise<GeolocationPosition>((resolve, reject) =>
         navigator.geolocation.getCurrentPosition(resolve, reject)
       );
       const data = await fetchWeather(position.coords.latitude, position.coords.longitude);
       setWeather(data);
-    } catch {
-      console.error("Could not get weather");
+    } catch (err) {
+      const message = err instanceof GeolocationPositionError
+        ? "Không thể truy cập vị trí. Hãy cấp quyền vị trí cho trình duyệt."
+        : "Không thể lấy thông tin thời tiết.";
+      setWeatherError(message);
+      console.error("Could not get weather:", err);
     } finally {
       setLoadingWeather(false);
     }
@@ -114,6 +120,9 @@ export default function DailyCheckIn() {
             )}
             {loadingWeather ? "Đang lấy thời tiết..." : "Lấy thời tiết hiện tại"}
           </button>
+        )}
+        {weatherError && (
+          <p className="text-red-500 text-xs mt-2 text-center">{weatherError}</p>
         )}
       </div>
 

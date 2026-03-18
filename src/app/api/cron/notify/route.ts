@@ -49,7 +49,8 @@ export async function GET(req: NextRequest) {
     subscriptions.flatMap((sub) => {
       try {
         return [webpush.sendNotification(JSON.parse(sub.subscription), payload)];
-      } catch {
+      } catch (err) {
+        console.error(`Failed to parse subscription ${sub.endpoint}:`, err);
         return [];
       }
     })

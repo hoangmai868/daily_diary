@@ -58,8 +58,8 @@ export async function getDiaryEntries(year?: number) {
   return await prisma.diaryEntry.findMany({
     where: {
       date: {
-        gte: new Date(`${y}-01-01`),
-        lte: new Date(`${y}-12-31`),
+        gte: new Date(`${y}-01-01T00:00:00.000Z`),
+        lte: new Date(`${y}-12-31T23:59:59.999Z`),
       },
     },
     orderBy: { date: "desc" },
