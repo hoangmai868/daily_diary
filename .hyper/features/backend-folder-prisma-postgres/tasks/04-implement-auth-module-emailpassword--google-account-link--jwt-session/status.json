@@ -1,0 +1,8 @@
+{
+  "status": "pending",
+  "origin": "plan",
+  "planTitle": "Implement auth module (email/password + Google account link + JWT session)",
+  "dependsOn": [
+    "03-add-local-postgresql-bootstrap--prisma-schemamigrationseed"
+  ]
+}

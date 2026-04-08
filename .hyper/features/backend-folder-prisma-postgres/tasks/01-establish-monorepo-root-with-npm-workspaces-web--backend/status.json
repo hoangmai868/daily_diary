@@ -1,0 +1,11 @@
+{
+  "status": "done",
+  "origin": "plan",
+  "planTitle": "Establish monorepo root with npm workspaces (`web` + `backend`)",
+  "dependsOn": [],
+  "schemaVersion": 1,
+  "startedAt": "2026-04-08T09:37:42.909Z",
+  "idempotencyKey": "hyper-backend-folder-prisma-postgres-01-establish-monorepo-root-with-npm-workspaces-web--backend-1",
+  "summary": "Created root package.json, .gitignore, and README.md to establish npm workspaces with web/backend scripts, and added a minimal backend/package.json so npm install succeeds. Updated CalendarScreen to resolve lint warnings encountered during verification. Verification: npm install, npm run -w web build, npm run -w web lint (pass).",
+  "completedAt": "2026-04-08T09:41:18.599Z"
+}

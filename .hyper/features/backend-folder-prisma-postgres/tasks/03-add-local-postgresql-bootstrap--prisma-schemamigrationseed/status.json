@@ -1,0 +1,11 @@
+{
+  "status": "in_progress",
+  "origin": "plan",
+  "planTitle": "Add local PostgreSQL bootstrap + Prisma schema/migration/seed",
+  "dependsOn": [
+    "02-scaffold-backend-fastify-typescript-app--linttest-baseline"
+  ],
+  "schemaVersion": 1,
+  "startedAt": "2026-04-08T09:55:19.207Z",
+  "idempotencyKey": "hyper-backend-folder-prisma-postgres-03-add-local-postgresql-bootstrap--prisma-schemamigrationseed-1"
+}

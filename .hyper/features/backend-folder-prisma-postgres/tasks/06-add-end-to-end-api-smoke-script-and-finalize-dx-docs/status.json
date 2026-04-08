@@ -1,0 +1,8 @@
+{
+  "status": "pending",
+  "origin": "plan",
+  "planTitle": "Add end-to-end API smoke script and finalize DX docs",
+  "dependsOn": [
+    "05-implement-diary-mood-and-ai-summary-rest-modules"
+  ]
+}

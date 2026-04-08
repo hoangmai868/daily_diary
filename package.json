@@ -1,42 +1,15 @@
 {
   "name": "daily-diary",
-  "version": "0.1.0",
   "private": true,
+  "workspaces": [
+    "web",
+    "backend"
+  ],
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
-    "lint": "eslint .",
-    "verify:ai": "tsx -e \"import { parseMoodResponse } from './src/lib/ai/analyzeDiary.testable.ts'; const valid = JSON.stringify({ mood: 'happy', color: '#FBBF24', summary: 'Hôm nay vui.' }); const invalid = '{\\\"mood\\\":\\\"happy\\\"'; const ok1 = parseMoodResponse(valid).mood === 'happy'; const ok2 = parseMoodResponse(invalid).mood === 'neutral'; if (ok1 && ok2) { console.log('PASS'); process.exit(0); } console.error('FAIL'); process.exit(1);\"",
-    "prisma:generate": "prisma generate",
-    "prisma:push": "prisma db push",
-    "db:seed": "prisma db seed"
-  },
-  "prisma": {
-    "seed": "tsx prisma/seed.ts"
-  },
-  "dependencies": {
-    "@prisma/client": "^5.20.0",
-    "bcryptjs": "^2.4.3",
-    "jose": "^5.6.3",
-    "lucide-react": "^0.468.0",
-    "next": "^16.0.0",
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1",
-    "zod": "^3.23.8"
-  },
-  "devDependencies": {
-    "@tailwindcss/postcss": "^4.0.2",
-    "@types/bcryptjs": "^2.4.2",
-    "@types/node": "^20.14.8",
-    "@types/react": "^18.3.3",
-    "@types/react-dom": "^18.3.0",
-    "eslint": "^9.11.1",
-    "eslint-config-next": "^16.2.1",
-    "postcss": "^8.4.47",
-    "prisma": "^5.20.0",
-    "tailwindcss": "^4.0.2",
-    "tsx": "^4.19.2",
-    "typescript": "^5.6.2"
+    "dev:web": "npm run -w web dev",
+    "dev:backend": "npm run -w backend dev",
+    "build": "npm run -w web build && npm run -w backend build",
+    "lint": "npm run -w web lint && npm run -w backend lint",
+    "test": "npm run -w backend test"
   }
 }

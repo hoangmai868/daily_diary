@@ -1,0 +1,8 @@
+{
+  "status": "pending",
+  "origin": "plan",
+  "planTitle": "Implement diary, mood, and AI summary REST modules",
+  "dependsOn": [
+    "04-implement-auth-module-emailpassword--google-account-link--jwt-session"
+  ]
+}

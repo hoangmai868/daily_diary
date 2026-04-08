@@ -1,0 +1,97 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id         String     @id @default(cuid())
+  email      String     @unique
+  name       String?
+  password   String?
+  createdAt  DateTime   @default(now())
+  updatedAt  DateTime   @updatedAt
+  accounts   Account[]
+  sessions   Session[]
+  diaryEntries DiaryEntry[]
+  moodLogs   MoodLog[]
+
+  @@index([email])
+}
+
+model Account {
+  id                String   @id @default(cuid())
+  userId            String
+  provider          String
+  providerAccountId String
+  accessToken       String?
+  refreshToken      String?
+  expiresAt         DateTime?
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+  user              User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([provider, providerAccountId])
+  @@index([userId])
+  @@index([provider])
+}
+
+model Session {
+  id        String   @id @default(cuid())
+  userId    String
+  token     String   @unique
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@index([token])
+}
+
+model DiaryEntry {
+  id         String     @id @default(cuid())
+  userId     String
+  entryDate  DateTime
+  title      String?
+  content    String
+  createdAt  DateTime   @default(now())
+  updatedAt  DateTime   @updatedAt
+  user       User       @relation(fields: [userId], references: [id], onDelete: Cascade)
+  moodLogs   MoodLog[]
+  aiAnalysis AIAnalysis?
+
+  @@index([userId, entryDate])
+  @@index([userId, createdAt])
+}
+
+model MoodLog {
+  id         String   @id @default(cuid())
+  userId     String
+  diaryEntryId String?
+  mood       String
+  intensity  Int?
+  note       String?
+  createdAt  DateTime @default(now())
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  diaryEntry DiaryEntry? @relation(fields: [diaryEntryId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@index([diaryEntryId])
+}
+
+model AIAnalysis {
+  id           String   @id @default(cuid())
+  diaryEntryId String   @unique
+  summary      String
+  sentiment    String?
+  keywords     String?
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+  diaryEntry   DiaryEntry @relation(fields: [diaryEntryId], references: [id], onDelete: Cascade)
+
+  @@index([diaryEntryId])
+}

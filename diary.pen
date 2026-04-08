@@ -1,0 +1,239 @@
+{
+  "version": "2.10",
+  "children": [
+    {
+      "type": "frame",
+      "id": "D6pPE",
+      "x": 0,
+      "y": 0,
+      "name": "Login",
+      "width": 1200,
+      "height": 800,
+      "fill": "$V:--background",
+      "layout": "vertical",
+      "gap": 24,
+      "padding": 64,
+      "justifyContent": "center",
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "frame",
+          "id": "iRSWR",
+          "name": "brand",
+          "layout": "vertical",
+          "gap": 6,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "94Xbk",
+              "name": "brandTitle",
+              "fill": "$V:--foreground",
+              "content": "Daily Diary",
+              "fontFamily": "$V:--font-primary",
+              "fontSize": 28,
+              "fontWeight": "600"
+            },
+            {
+              "type": "text",
+              "id": "EQtOL",
+              "name": "brandSub",
+              "fill": "$V:--muted-foreground",
+              "content": "Sign in to continue your writing",
+              "fontFamily": "$V:--font-secondary",
+              "fontSize": 14,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "id": "dIYh2",
+          "type": "ref",
+          "ref": "V:tcMJ2",
+          "width": 480,
+          "name": "card",
+          "x": 360,
+          "y": 220,
+          "height": "fit_content",
+          "descendants": {
+            "V:Ad3wl": {
+              "type": "frame",
+              "id": "sVzJW",
+              "name": "header",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 6,
+              "padding": 24,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "j7BrT",
+                  "fill": "#000000",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Welcome back",
+                  "fontFamily": "Roboto",
+                  "fontSize": 20,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "GYp3R",
+                  "fill": "#000000",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Use your email and password to sign in.",
+                  "fontFamily": "Roboto Mono",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            "V:dgIRA": {
+              "type": "frame",
+              "id": "13cd2",
+              "name": "content",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 16,
+              "padding": 24,
+              "children": [
+                {
+                  "id": "4e1X2",
+                  "type": "ref",
+                  "ref": "V:5wVfn",
+                  "width": "fill_container",
+                  "name": "email",
+                  "x": 24,
+                  "y": 24,
+                  "descendants": {
+                    "V:u8QE6": {
+                      "width": "fill_container"
+                    },
+                    "V:652t2": {
+                      "content": "Email address",
+                      "width": "fill_container"
+                    },
+                    "V:TJYFY": {
+                      "width": "fill_container"
+                    },
+                    "V:QEFFJ": {
+                      "content": "you@example.com",
+                      "width": "fill_container"
+                    }
+                  }
+                },
+                {
+                  "id": "a2FCv",
+                  "type": "ref",
+                  "ref": "V:5wVfn",
+                  "width": "fill_container",
+                  "name": "password",
+                  "x": 24,
+                  "y": 106,
+                  "descendants": {
+                    "V:u8QE6": {
+                      "width": "fill_container"
+                    },
+                    "V:652t2": {
+                      "content": "Password",
+                      "width": "fill_container"
+                    },
+                    "V:TJYFY": {
+                      "width": "fill_container"
+                    },
+                    "V:QEFFJ": {
+                      "content": "********",
+                      "width": "fill_container"
+                    }
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "8BmT9",
+                  "name": "forgotRow",
+                  "width": "fill_container",
+                  "justifyContent": "end",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "d5UFp",
+                      "name": "forgotText",
+                      "fill": "#000000",
+                      "content": "Forgot password?",
+                      "fontFamily": "Roboto Mono",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            "V:XQCHD": {
+              "type": "frame",
+              "id": "VaEGb",
+              "name": "actions",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 12,
+              "padding": 24,
+              "children": [
+                {
+                  "id": "jUDgV",
+                  "type": "ref",
+                  "ref": "V:bf6GF",
+                  "width": "fill_container",
+                  "name": "loginBtn",
+                  "x": 24,
+                  "y": 24,
+                  "descendants": {
+                    "V:RBuHZ": {
+                      "enabled": false
+                    },
+                    "V:MBpWS": {
+                      "content": "Sign in",
+                      "x": 194.5
+                    }
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "9qKLH",
+                  "name": "footerRow",
+                  "width": "fill_container",
+                  "gap": 6,
+                  "justifyContent": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "6S1Ki",
+                      "name": "footerText1",
+                      "fill": "#000000",
+                      "content": "New here?",
+                      "fontFamily": "Roboto Mono",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "JaEEe",
+                      "name": "footerText2",
+                      "fill": "#000000",
+                      "content": "Create an account",
+                      "fontFamily": "Roboto Mono",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "imports": {
+    "V": "pencil:nitro.lib.pen"
+  }
+}

@@ -1,0 +1,3724 @@
+{
+  "version": "2.10",
+  "children": [
+    {
+      "type": "frame",
+      "id": "k6izy",
+      "x": 900,
+      "y": 60,
+      "name": "Daily Diary / Calendar",
+      "clip": true,
+      "width": 390,
+      "height": 844,
+      "fill": "#F7EFE7",
+      "cornerRadius": 16,
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "n7ogx",
+          "name": "statusBar",
+          "width": "fill_container",
+          "height": 62,
+          "padding": [
+            0,
+            20
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "pv0pj",
+              "name": "time",
+              "fill": "#1A1A1A",
+              "content": "9:41",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "600"
+            },
+            {
+              "type": "frame",
+              "id": "oksRE",
+              "name": "statusIcons",
+              "gap": 8,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "ellipse",
+                  "id": "WNgUm",
+                  "name": "sig",
+                  "fill": "#6B6B6B",
+                  "width": 8,
+                  "height": 8
+                },
+                {
+                  "type": "ellipse",
+                  "id": "0li8d",
+                  "name": "net",
+                  "fill": "#6B6B6B",
+                  "width": 8,
+                  "height": 8
+                },
+                {
+                  "type": "rectangle",
+                  "cornerRadius": 3,
+                  "id": "bDXcV",
+                  "name": "bat",
+                  "fill": "#6B6B6B",
+                  "width": 20,
+                  "height": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "dxbeB",
+          "name": "contentWrap",
+          "width": "fill_container",
+          "height": "fill_container",
+          "fill": "#F7EFE7",
+          "layout": "vertical",
+          "gap": 20,
+          "padding": 20,
+          "children": [
+            {
+              "type": "frame",
+              "id": "4KuYa",
+              "name": "header",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "ww7NM",
+                  "name": "title",
+                  "fill": "#1A1A1A",
+                  "content": "Daily Diary",
+                  "fontFamily": "Geist",
+                  "fontSize": 28,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "eNHgU",
+                  "name": "sub",
+                  "fill": "#6F6258",
+                  "content": "April 2026",
+                  "fontFamily": "Geist",
+                  "fontSize": 14,
+                  "fontWeight": "500"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "6d4b5",
+              "name": "calendarCard",
+              "width": "fill_container",
+              "fill": "#D6C8BB",
+              "cornerRadius": 16,
+              "layout": "vertical",
+              "gap": 14,
+              "padding": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Qtubl",
+                  "name": "weekRow",
+                  "width": "fill_container",
+                  "justifyContent": "space_between",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "jijWo",
+                      "name": "wd1",
+                      "fill": "#6F6258",
+                      "content": "SUN",
+                      "fontFamily": "Geist",
+                      "fontSize": 11,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "vqtaV",
+                      "name": "wd2",
+                      "fill": "#6F6258",
+                      "content": "MON",
+                      "fontFamily": "Geist",
+                      "fontSize": 11,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "VhmTE",
+                      "name": "wd3",
+                      "fill": "#6F6258",
+                      "content": "TUE",
+                      "fontFamily": "Geist",
+                      "fontSize": 11,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "QPBS4",
+                      "name": "wd4",
+                      "fill": "#6F6258",
+                      "content": "WED",
+                      "fontFamily": "Geist",
+                      "fontSize": 11,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "jx1Dr",
+                      "name": "wd5",
+                      "fill": "#6F6258",
+                      "content": "THU",
+                      "fontFamily": "Geist",
+                      "fontSize": 11,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "nWFBF",
+                      "name": "wd6",
+                      "fill": "#6F6258",
+                      "content": "FRI",
+                      "fontFamily": "Geist",
+                      "fontSize": 11,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "YT6Pk",
+                      "name": "wd7",
+                      "fill": "#6F6258",
+                      "content": "SAT",
+                      "fontFamily": "Geist",
+                      "fontSize": 11,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "jmJuO",
+                  "name": "grid",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "uhXAH",
+                      "name": "r1",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "2m5wM",
+                          "name": "d01",
+                          "fill": "#C8D8C2",
+                          "width": 40,
+                          "height": 40
+                        },
+                        {
+                          "type": "ellipse",
+                          "id": "0qtBT",
+                          "name": "d02",
+                          "fill": "#EFCB9B",
+                          "width": 40,
+                          "height": 40
+                        },
+                        {
+                          "type": "ellipse",
+                          "id": "RYJaR",
+                          "name": "d03",
+                          "fill": "#E4C3CC",
+                          "width": 40,
+                          "height": 40
+                        },
+                        {
+                          "type": "ellipse",
+                          "id": "Mzkza",
+                          "name": "d04",
+                          "fill": "#E2DCCF",
+                          "width": 40,
+                          "height": 40
+                        },
+                        {
+                          "type": "ellipse",
+                          "id": "QICRj",
+                          "name": "d05",
+                          "fill": "#C8D8C2",
+                          "width": 40,
+                          "height": 40
+                        },
+                        {
+                          "type": "ellipse",
+                          "id": "y9CgG",
+                          "name": "d06",
+                          "fill": "#EFCB9B",
+                          "width": 40,
+                          "height": 40
+                        },
+                        {
+                          "type": "ellipse",
+                          "id": "mojIv",
+                          "name": "d07",
+                          "fill": "#E4C3CC",
+                          "width": 40,
+                          "height": 40
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "pAeHR",
+                      "name": "r2",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "SCb9k",
+                          "name": "r2d1",
+                          "fill": "#EFCB9B",
+                          "width": 40,
+                          "height": 40
+                        },
+                        {
+                          "type": "ellipse",
+                          "id": "2SjeM",
+                          "name": "r2d2",
+                          "fill": "#E4C3CC",
+                          "width": 40,
+                          "height": 40
+                        },
+                        {
+                          "type": "ellipse",
+                          "id": "J4U28",
+                          "name": "r2d3",
+                          "fill": "#E2DCCF",
+                          "width": 40,
+                          "height": 40
+                        },
+                        {
+                          "type": "ellipse",
+                          "id": "hjZoY",
+                          "name": "r2d4",
+                          "fill": "#C8D8C2",
+                          "width": 40,
+                          "height": 40
+                        },
+                        {
+                          "type": "ellipse",
+                          "id": "rSEEG",
+                          "name": "r2d5",
+                          "fill": "#EFCB9B",
+                          "width": 40,
+                          "height": 40
+                        },
+                        {
+                          "type": "ellipse",
+                          "id": "VTIso",
+                          "name": "r2d6",
+                          "fill": "#E4C3CC",
+                          "width": 40,
+                          "height": 40
+                        },
+                        {
+                          "type": "ellipse",
+                          "id": "uEs1e",
+                          "name": "r2d7",
+                          "fill": "#C8D8C2",
+                          "width": 40,
+                          "height": 40
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "RLhXj",
+                      "name": "r3",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "aSzB2",
+                          "name": "r3d1",
+                          "fill": "#E2DCCF",
+                          "width": 40,
+                          "height": 40
+                        },
+                        {
+                          "type": "ellipse",
+                          "id": "UUD16",
+                          "name": "r3d2",
+                          "fill": "#C8D8C2",
+                          "width": 40,
+                          "height": 40
+                        },
+                        {
+                          "type": "ellipse",
+                          "id": "jYeCJ",
+                          "name": "r3d3",
+                          "fill": "#EFCB9B",
+                          "width": 40,
+                          "height": 40
+                        },
+                        {
+                          "type": "ellipse",
+                          "id": "LwhHM",
+                          "name": "r3d4",
+                          "fill": "#E4C3CC",
+                          "width": 40,
+                          "height": 40
+                        },
+                        {
+                          "type": "ellipse",
+                          "id": "GJyrD",
+                          "name": "r3d5",
+                          "fill": "#E2DCCF",
+                          "width": 40,
+                          "height": 40
+                        },
+                        {
+                          "type": "ellipse",
+                          "id": "24xyY",
+                          "name": "r3d6",
+                          "fill": "#C8D8C2",
+                          "width": 40,
+                          "height": 40
+                        },
+                        {
+                          "type": "ellipse",
+                          "id": "Ct4vn",
+                          "name": "r3d7",
+                          "fill": "#EFCB9B",
+                          "width": 40,
+                          "height": 40
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "s4DKj",
+                      "name": "r4",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "IXCIZ",
+                          "name": "r4d1",
+                          "fill": "#E4C3CC",
+                          "width": 40,
+                          "height": 40
+                        },
+                        {
+                          "type": "ellipse",
+                          "id": "P672G",
+                          "name": "r4d2",
+                          "fill": "#C8D8C2",
+                          "width": 40,
+                          "height": 40
+                        },
+                        {
+                          "type": "ellipse",
+                          "id": "IPkaM",
+                          "name": "r4d3",
+                          "fill": "#E2DCCF",
+                          "width": 40,
+                          "height": 40
+                        },
+                        {
+                          "type": "ellipse",
+                          "id": "jgTVG",
+                          "name": "r4d4",
+                          "fill": "#EFCB9B",
+                          "width": 40,
+                          "height": 40
+                        },
+                        {
+                          "type": "ellipse",
+                          "id": "Y3A4E",
+                          "name": "r4d5",
+                          "fill": "#E4C3CC",
+                          "width": 40,
+                          "height": 40
+                        },
+                        {
+                          "type": "ellipse",
+                          "id": "Uvnc5",
+                          "name": "r4d6",
+                          "fill": "#E2DCCF",
+                          "width": 40,
+                          "height": 40
+                        },
+                        {
+                          "type": "ellipse",
+                          "id": "UnHut",
+                          "name": "r4d7",
+                          "fill": "#C8D8C2",
+                          "width": 40,
+                          "height": 40
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "E8834",
+                      "name": "r5",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "nIoYv",
+                          "name": "r5d1",
+                          "fill": "#EFCB9B",
+                          "width": 40,
+                          "height": 40
+                        },
+                        {
+                          "type": "ellipse",
+                          "id": "7c1mR",
+                          "name": "r5d2",
+                          "fill": "#C8D8C2",
+                          "width": 40,
+                          "height": 40
+                        },
+                        {
+                          "type": "ellipse",
+                          "id": "nwvAS",
+                          "name": "r5d3",
+                          "fill": "#E4C3CC",
+                          "width": 40,
+                          "height": 40
+                        },
+                        {
+                          "type": "ellipse",
+                          "id": "dZBtD",
+                          "name": "r5d4",
+                          "fill": "#E2DCCF",
+                          "width": 40,
+                          "height": 40
+                        },
+                        {
+                          "type": "ellipse",
+                          "id": "etN0N",
+                          "name": "r5d5",
+                          "fill": "#C8D8C2",
+                          "width": 40,
+                          "height": 40
+                        },
+                        {
+                          "type": "ellipse",
+                          "id": "Ojnz5",
+                          "name": "r5d6",
+                          "fill": "#EFCB9B",
+                          "width": 40,
+                          "height": 40
+                        },
+                        {
+                          "type": "ellipse",
+                          "id": "K6LHZ",
+                          "name": "r5d7",
+                          "fill": "#E4C3CC",
+                          "width": 40,
+                          "height": 40
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "F2iJF",
+              "name": "legend",
+              "width": "fill_container",
+              "fill": "#D6C8BB",
+              "cornerRadius": 16,
+              "layout": "vertical",
+              "gap": 10,
+              "padding": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "eBy8D",
+                  "name": "legendTitle",
+                  "fill": "#1A1A1A",
+                  "content": "Mood Palette",
+                  "fontFamily": "Geist",
+                  "fontSize": 14,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "frame",
+                  "id": "xVAPr",
+                  "name": "legendRow",
+                  "width": "fill_container",
+                  "justifyContent": "space_between",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "b5OT1",
+                      "name": "lg1",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "a9gAA",
+                          "name": "lg1dot",
+                          "fill": "#C8D8C2",
+                          "width": 12,
+                          "height": 12
+                        },
+                        {
+                          "type": "text",
+                          "id": "Zgrp1",
+                          "name": "lg1txt",
+                          "fill": "#4C433D",
+                          "content": "Calm",
+                          "fontFamily": "Geist",
+                          "fontSize": 12,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "QXRHB",
+                      "name": "lg2",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "33vHX",
+                          "name": "lg2dot",
+                          "fill": "#EFCB9B",
+                          "width": 12,
+                          "height": 12
+                        },
+                        {
+                          "type": "text",
+                          "id": "Bo5FD",
+                          "name": "lg2txt",
+                          "fill": "#4C433D",
+                          "content": "Energetic",
+                          "fontFamily": "Geist",
+                          "fontSize": 12,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "FoRqv",
+                      "name": "lg3",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "pGyob",
+                          "name": "lg3dot",
+                          "fill": "#E4C3CC",
+                          "width": 12,
+                          "height": 12
+                        },
+                        {
+                          "type": "text",
+                          "id": "2fqAF",
+                          "name": "lg3txt",
+                          "fill": "#4C433D",
+                          "content": "Reflective",
+                          "fontFamily": "Geist",
+                          "fontSize": 12,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "a7fcF",
+              "name": "openEntry",
+              "width": "fill_container",
+              "height": 52,
+              "fill": "#CC8962",
+              "cornerRadius": 9999,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "hFtcI",
+                  "name": "openEntryLabel",
+                  "fill": "#FFFFFF",
+                  "content": "Open Today's Entry",
+                  "fontFamily": "Geist",
+                  "fontSize": 14,
+                  "fontWeight": "600"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "MC9eU",
+          "name": "bottomWrap",
+          "width": "fill_container",
+          "height": 95,
+          "fill": "#F7EFE7",
+          "padding": [
+            12,
+            21,
+            21,
+            21
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "mGSgb",
+              "name": "tabPill",
+              "width": "fill_container",
+              "height": 62,
+              "fill": "#F7EFE7",
+              "cornerRadius": 36,
+              "stroke": {
+                "thickness": 1,
+                "fill": "#C5BEB6"
+              },
+              "padding": 4,
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "9u2dA",
+                  "name": "tab1",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "#CC8962",
+                  "cornerRadius": 26,
+                  "layout": "vertical",
+                  "gap": 4,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "ellipse",
+                      "id": "Yaw6z",
+                      "name": "tab1icon",
+                      "fill": "#FFFFFF",
+                      "width": 18,
+                      "height": 18
+                    },
+                    {
+                      "type": "text",
+                      "id": "t70bK",
+                      "name": "tab1txt",
+                      "fill": "#FFFFFF",
+                      "content": "HOME",
+                      "fontFamily": "Geist",
+                      "fontSize": 10,
+                      "fontWeight": "600",
+                      "letterSpacing": 0.5
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "sSXEK",
+                  "name": "tab2",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "cornerRadius": 26,
+                  "layout": "vertical",
+                  "gap": 4,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "ellipse",
+                      "id": "YRTqs",
+                      "name": "tab2icon",
+                      "fill": "#6B6B6B",
+                      "width": 18,
+                      "height": 18
+                    },
+                    {
+                      "type": "text",
+                      "id": "PixhY",
+                      "name": "tab2txt",
+                      "fill": "#6F6258",
+                      "content": "MOODS",
+                      "fontFamily": "Geist",
+                      "fontSize": 10,
+                      "fontWeight": "600",
+                      "letterSpacing": 0.5
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "z8JYX",
+                  "name": "tab3",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "cornerRadius": 26,
+                  "layout": "vertical",
+                  "gap": 4,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "ellipse",
+                      "id": "RT99M",
+                      "name": "tab3icon",
+                      "fill": "#6B6B6B",
+                      "width": 18,
+                      "height": 18
+                    },
+                    {
+                      "type": "text",
+                      "id": "SyfDb",
+                      "name": "tab3txt",
+                      "fill": "#6F6258",
+                      "content": "STATS",
+                      "fontFamily": "Geist",
+                      "fontSize": 10,
+                      "fontWeight": "600",
+                      "letterSpacing": 0.5
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "S2X7M",
+                  "name": "tab4",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "cornerRadius": 26,
+                  "layout": "vertical",
+                  "gap": 4,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "ellipse",
+                      "id": "JwkEd",
+                      "name": "tab4icon",
+                      "fill": "#6B6B6B",
+                      "width": 18,
+                      "height": 18
+                    },
+                    {
+                      "type": "text",
+                      "id": "XEcjY",
+                      "name": "tab4txt",
+                      "fill": "#6F6258",
+                      "content": "SETTINGS",
+                      "fontFamily": "Geist",
+                      "fontSize": 10,
+                      "fontWeight": "600",
+                      "letterSpacing": 0.5
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "AoaMU",
+      "x": 1340,
+      "y": 60,
+      "name": "Daily Diary / Entry Detail",
+      "clip": true,
+      "width": 390,
+      "height": 844,
+      "fill": "#F7EFE7",
+      "cornerRadius": 16,
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "G0LtC",
+          "name": "statusBar2",
+          "width": "fill_container",
+          "height": 62,
+          "padding": [
+            0,
+            20
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "teL75",
+              "name": "time2",
+              "fill": "#1A1A1A",
+              "content": "9:41",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "600"
+            },
+            {
+              "type": "frame",
+              "id": "SGsJF",
+              "name": "statusIcons2",
+              "gap": 8,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "ellipse",
+                  "id": "LwqIc",
+                  "name": "sig2",
+                  "fill": "#6B6B6B",
+                  "width": 8,
+                  "height": 8
+                },
+                {
+                  "type": "ellipse",
+                  "id": "B16qe",
+                  "name": "net2",
+                  "fill": "#6B6B6B",
+                  "width": 8,
+                  "height": 8
+                },
+                {
+                  "type": "rectangle",
+                  "cornerRadius": 3,
+                  "id": "ENq4a",
+                  "name": "bat2",
+                  "fill": "#6B6B6B",
+                  "width": 20,
+                  "height": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "vdbk6",
+          "name": "content2",
+          "width": "fill_container",
+          "height": "fill_container",
+          "fill": "#F7EFE7",
+          "layout": "vertical",
+          "gap": 20,
+          "padding": 20,
+          "children": [
+            {
+              "type": "frame",
+              "id": "ybFDV",
+              "name": "navRow",
+              "width": "fill_container",
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "4xexB",
+                  "name": "backChip",
+                  "width": 34,
+                  "height": 34,
+                  "fill": "#D6C8BB",
+                  "cornerRadius": 9999,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "XFRK8",
+                      "name": "backGlyph",
+                      "fill": "#1A1A1A",
+                      "content": "<",
+                      "fontFamily": "Geist",
+                      "fontSize": 16,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "k2quU",
+                  "name": "entryTitle",
+                  "fill": "#1A1A1A",
+                  "content": "Entry Detail",
+                  "fontFamily": "Geist",
+                  "fontSize": 28,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "frame",
+                  "id": "H9CJc",
+                  "name": "spacer",
+                  "width": 34,
+                  "height": 34
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "u9uzL",
+              "name": "dateCard",
+              "width": "fill_container",
+              "fill": "#D6C8BB",
+              "cornerRadius": 16,
+              "layout": "vertical",
+              "gap": 8,
+              "padding": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "EneNt",
+                  "name": "dateLabel",
+                  "fill": "#4C433D",
+                  "content": "Wednesday · April 8",
+                  "fontFamily": "Geist",
+                  "fontSize": 14,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "frame",
+                  "id": "RH5a6",
+                  "name": "weatherRow",
+                  "width": "fill_container",
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "5haZ2",
+                      "name": "weatherTitle",
+                      "fill": "#1A1A1A",
+                      "content": "Weather",
+                      "fontFamily": "Geist",
+                      "fontSize": 14,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "gnUtU",
+                      "name": "weatherIcons",
+                      "gap": 10,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "kG3d9",
+                          "name": "sun",
+                          "fill": "#EFCB9B",
+                          "width": 18,
+                          "height": 18
+                        },
+                        {
+                          "type": "ellipse",
+                          "id": "0ITqE",
+                          "name": "cloud",
+                          "fill": "#E2DCCF",
+                          "width": 18,
+                          "height": 18
+                        },
+                        {
+                          "type": "ellipse",
+                          "id": "rcQ5z",
+                          "name": "rain",
+                          "fill": "#C8D8C2",
+                          "width": 18,
+                          "height": 18
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "J20OG",
+              "name": "moodCard",
+              "width": "fill_container",
+              "fill": "#D6C8BB",
+              "cornerRadius": 16,
+              "layout": "vertical",
+              "gap": 12,
+              "padding": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "nBR0p",
+                  "name": "moodTitle",
+                  "fill": "#1A1A1A",
+                  "content": "Mood",
+                  "fontFamily": "Geist",
+                  "fontSize": 14,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "frame",
+                  "id": "940Ry",
+                  "name": "moodRow",
+                  "width": "fill_container",
+                  "justifyContent": "space_between",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "nfnvU",
+                      "name": "m1",
+                      "width": 64,
+                      "height": 64,
+                      "fill": "#C8D8C2",
+                      "cornerRadius": 9999,
+                      "layout": "vertical",
+                      "gap": 6,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "1KlRC",
+                          "name": "m1dot",
+                          "fill": "#FFFFFF",
+                          "width": 16,
+                          "height": 16
+                        },
+                        {
+                          "type": "text",
+                          "id": "paEUQ",
+                          "name": "m1txt",
+                          "fill": "#4C433D",
+                          "content": "CALM",
+                          "fontFamily": "Geist",
+                          "fontSize": 10,
+                          "fontWeight": "600",
+                          "letterSpacing": 0.5
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "jkHJv",
+                      "name": "m2",
+                      "width": 64,
+                      "height": 64,
+                      "fill": "#EFCB9B",
+                      "cornerRadius": 9999,
+                      "layout": "vertical",
+                      "gap": 6,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "AsXU5",
+                          "name": "m2dot",
+                          "fill": "#FFFFFF",
+                          "width": 16,
+                          "height": 16
+                        },
+                        {
+                          "type": "text",
+                          "id": "FPTdY",
+                          "name": "m2txt",
+                          "fill": "#4C433D",
+                          "content": "JOY",
+                          "fontFamily": "Geist",
+                          "fontSize": 10,
+                          "fontWeight": "600",
+                          "letterSpacing": 0.5
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "RUdXm",
+                      "name": "m3",
+                      "width": 64,
+                      "height": 64,
+                      "fill": "#E4C3CC",
+                      "cornerRadius": 9999,
+                      "layout": "vertical",
+                      "gap": 6,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "aIqXj",
+                          "name": "m3dot",
+                          "fill": "#FFFFFF",
+                          "width": 16,
+                          "height": 16
+                        },
+                        {
+                          "type": "text",
+                          "id": "eZpxB",
+                          "name": "m3txt",
+                          "fill": "#4C433D",
+                          "content": "DEEP",
+                          "fontFamily": "Geist",
+                          "fontSize": 10,
+                          "fontWeight": "600",
+                          "letterSpacing": 0.5
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "tTSaK",
+                      "name": "m4",
+                      "width": 64,
+                      "height": 64,
+                      "fill": "#E2DCCF",
+                      "cornerRadius": 9999,
+                      "layout": "vertical",
+                      "gap": 6,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "q8rk3",
+                          "name": "m4dot",
+                          "fill": "#FFFFFF",
+                          "width": 16,
+                          "height": 16
+                        },
+                        {
+                          "type": "text",
+                          "id": "6fmVT",
+                          "name": "m4txt",
+                          "fill": "#4C433D",
+                          "content": "CLEAR",
+                          "fontFamily": "Geist",
+                          "fontSize": 10,
+                          "fontWeight": "600",
+                          "letterSpacing": 0.5
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "QHnWo",
+              "name": "imageCard",
+              "width": "fill_container",
+              "height": 250,
+              "fill": "#D6C8BB",
+              "cornerRadius": 16,
+              "layout": "vertical",
+              "gap": 12,
+              "padding": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "ftmKa",
+                  "name": "imgTitle",
+                  "fill": "#1A1A1A",
+                  "content": "Memory Image",
+                  "fontFamily": "Geist",
+                  "fontSize": 14,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "frame",
+                  "id": "xhkkY",
+                  "name": "imgPlaceholder",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "#F7EFE7",
+                  "cornerRadius": 12,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "#CC8962"
+                  },
+                  "layout": "vertical",
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 6,
+                      "id": "InKAW",
+                      "name": "imgGlyph",
+                      "fill": "#E2DCCF",
+                      "width": 42,
+                      "height": 30
+                    },
+                    {
+                      "type": "text",
+                      "id": "Z3rBN",
+                      "name": "imgCaption",
+                      "fill": "#6F6258",
+                      "content": "Large photo placeholder",
+                      "fontFamily": "Geist",
+                      "fontSize": 12,
+                      "fontWeight": "500"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "74LAW",
+              "name": "notesCard",
+              "width": "fill_container",
+              "fill": "#D6C8BB",
+              "cornerRadius": 16,
+              "layout": "vertical",
+              "gap": 8,
+              "padding": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "cfuJy",
+                  "name": "notesTitle",
+                  "fill": "#1A1A1A",
+                  "content": "Notes",
+                  "fontFamily": "Geist",
+                  "fontSize": 14,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "TTQ8T",
+                  "name": "notesBody",
+                  "fill": "#4C433D",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Breathing felt easier after sunset walk. Light breeze, warm tea, and a calm evening routine.",
+                  "lineHeight": 1.4,
+                  "fontFamily": "Geist",
+                  "fontSize": 13,
+                  "fontWeight": "500"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "XagL2",
+              "name": "saveBtn",
+              "width": "fill_container",
+              "height": 52,
+              "fill": "#CC8962",
+              "cornerRadius": 9999,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "38wby",
+                  "name": "saveLabel",
+                  "fill": "#FFFFFF",
+                  "content": "Save Entry",
+                  "fontFamily": "Geist",
+                  "fontSize": 14,
+                  "fontWeight": "600"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "80FcY",
+      "x": 1780,
+      "y": 60,
+      "name": "Daily Diary / Moods",
+      "clip": true,
+      "width": 390,
+      "height": 844,
+      "fill": "#F7EFE7",
+      "cornerRadius": 16,
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "Dcn08",
+          "name": "mStatus",
+          "width": "fill_container",
+          "height": 62,
+          "padding": [
+            0,
+            20
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "8moHJ",
+              "name": "time",
+              "fill": "#1A1A1A",
+              "content": "9:41",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "600"
+            },
+            {
+              "type": "frame",
+              "id": "ulbal",
+              "name": "statusIcons",
+              "gap": 8,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "ellipse",
+                  "id": "E3udM",
+                  "name": "sig",
+                  "fill": "#6B6B6B",
+                  "width": 8,
+                  "height": 8
+                },
+                {
+                  "type": "ellipse",
+                  "id": "Z25uW",
+                  "name": "net",
+                  "fill": "#6B6B6B",
+                  "width": 8,
+                  "height": 8
+                },
+                {
+                  "type": "rectangle",
+                  "cornerRadius": 3,
+                  "id": "nOJKM",
+                  "name": "bat",
+                  "fill": "#6B6B6B",
+                  "width": 20,
+                  "height": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "PTLDE",
+          "name": "mContent",
+          "width": "fill_container",
+          "height": "fill_container",
+          "fill": "#F7EFE7",
+          "layout": "vertical",
+          "gap": 20,
+          "padding": 20,
+          "children": [
+            {
+              "type": "frame",
+              "id": "WFrl2",
+              "name": "mHeader",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "3in6q",
+                  "name": "mTitle",
+                  "fill": "#1A1A1A",
+                  "content": "Mood Insights",
+                  "fontFamily": "Geist",
+                  "fontSize": 28,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "URsaM",
+                  "name": "mSub",
+                  "fill": "#6F6258",
+                  "content": "Track your emotional rhythm",
+                  "fontFamily": "Geist",
+                  "fontSize": 14,
+                  "fontWeight": "500"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "0feXU",
+              "name": "todayCard",
+              "width": "fill_container",
+              "fill": "#D6C8BB",
+              "cornerRadius": 16,
+              "layout": "vertical",
+              "gap": 14,
+              "padding": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "BfV5V",
+                  "name": "todayTitle",
+                  "fill": "#1A1A1A",
+                  "content": "Today's Mood",
+                  "fontFamily": "Geist",
+                  "fontSize": 14,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "frame",
+                  "id": "UmKpS",
+                  "name": "todayRow",
+                  "width": "fill_container",
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "ellipse",
+                      "id": "YBNGo",
+                      "name": "todayBadge",
+                      "fill": "#E4C3CC",
+                      "width": 92,
+                      "height": 92
+                    },
+                    {
+                      "type": "text",
+                      "id": "UGRUe",
+                      "name": "todayMood",
+                      "fill": "#4C433D",
+                      "content": "Reflective",
+                      "fontFamily": "Geist",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ZI8wn",
+              "name": "streakCard",
+              "width": "fill_container",
+              "fill": "#D6C8BB",
+              "cornerRadius": 16,
+              "padding": 16,
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "vwFaZ",
+                  "name": "streakLabel",
+                  "fill": "#1A1A1A",
+                  "content": "Current streak",
+                  "fontFamily": "Geist",
+                  "fontSize": 14,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "9ajsq",
+                  "name": "streakValue",
+                  "fill": "#CC8962",
+                  "content": "12 days",
+                  "fontFamily": "Geist",
+                  "fontSize": 20,
+                  "fontWeight": "700"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "qCm8w",
+              "name": "logCard",
+              "width": "fill_container",
+              "fill": "#D6C8BB",
+              "cornerRadius": 16,
+              "layout": "vertical",
+              "gap": 12,
+              "padding": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "KwqKT",
+                  "name": "logTitle",
+                  "fill": "#1A1A1A",
+                  "content": "Recent moods",
+                  "fontFamily": "Geist",
+                  "fontSize": 14,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "frame",
+                  "id": "rbbbW",
+                  "name": "log1",
+                  "width": "fill_container",
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "lWytS",
+                      "name": "log1Left",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "M8vZP",
+                          "name": "log1Dot",
+                          "fill": "#C8D8C2",
+                          "width": 12,
+                          "height": 12
+                        },
+                        {
+                          "type": "text",
+                          "id": "xpgEH",
+                          "name": "log1Txt",
+                          "fill": "#4C433D",
+                          "content": "Calm",
+                          "fontFamily": "Geist",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "GemxG",
+                      "name": "log1Date",
+                      "fill": "#6F6258",
+                      "content": "Apr 7",
+                      "fontFamily": "Geist",
+                      "fontSize": 12,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "CGx8K",
+                  "name": "log2",
+                  "width": "fill_container",
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "2n024",
+                      "name": "log2Left",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "1hd25",
+                          "name": "log2Dot",
+                          "fill": "#EFCB9B",
+                          "width": 12,
+                          "height": 12
+                        },
+                        {
+                          "type": "text",
+                          "id": "v8Lkb",
+                          "name": "log2Txt",
+                          "fill": "#4C433D",
+                          "content": "Energetic",
+                          "fontFamily": "Geist",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "NHIo1",
+                      "name": "log2Date",
+                      "fill": "#6F6258",
+                      "content": "Apr 6",
+                      "fontFamily": "Geist",
+                      "fontSize": 12,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "7hWl7",
+                  "name": "log3",
+                  "width": "fill_container",
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "jO4f6",
+                      "name": "log3Left",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "ij99d",
+                          "name": "log3Dot",
+                          "fill": "#E2DCCF",
+                          "width": 12,
+                          "height": 12
+                        },
+                        {
+                          "type": "text",
+                          "id": "jQici",
+                          "name": "log3Txt",
+                          "fill": "#4C433D",
+                          "content": "Clear",
+                          "fontFamily": "Geist",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "eQHUb",
+                      "name": "log3Date",
+                      "fill": "#6F6258",
+                      "content": "Apr 5",
+                      "fontFamily": "Geist",
+                      "fontSize": 12,
+                      "fontWeight": "500"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "lH2DY",
+              "name": "quickCard",
+              "width": "fill_container",
+              "fill": "#D6C8BB",
+              "cornerRadius": 16,
+              "layout": "vertical",
+              "gap": 10,
+              "padding": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "j7Zmq",
+                  "name": "quickTitle",
+                  "fill": "#1A1A1A",
+                  "content": "Quick mood check",
+                  "fontFamily": "Geist",
+                  "fontSize": 14,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "frame",
+                  "id": "peTl0",
+                  "name": "quickRow",
+                  "width": "fill_container",
+                  "justifyContent": "space_between",
+                  "children": [
+                    {
+                      "type": "ellipse",
+                      "id": "5FA1U",
+                      "name": "q1",
+                      "fill": "#C8D8C2",
+                      "width": 44,
+                      "height": 44
+                    },
+                    {
+                      "type": "ellipse",
+                      "id": "rFDJw",
+                      "name": "q2",
+                      "fill": "#EFCB9B",
+                      "width": 44,
+                      "height": 44
+                    },
+                    {
+                      "type": "ellipse",
+                      "id": "bOX9Z",
+                      "name": "q3",
+                      "fill": "#E4C3CC",
+                      "width": 44,
+                      "height": 44
+                    },
+                    {
+                      "type": "ellipse",
+                      "id": "11SIu",
+                      "name": "q4",
+                      "fill": "#E2DCCF",
+                      "width": 44,
+                      "height": 44
+                    },
+                    {
+                      "type": "ellipse",
+                      "id": "vrj0T",
+                      "name": "q5",
+                      "fill": "#C8D8C2",
+                      "width": 44,
+                      "height": 44
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "7hAGY",
+          "name": "mBottom",
+          "width": "fill_container",
+          "height": 95,
+          "fill": "#F7EFE7",
+          "padding": [
+            12,
+            21,
+            21,
+            21
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "7ItQc",
+              "name": "tabPill",
+              "width": "fill_container",
+              "height": 62,
+              "fill": "#F7EFE7",
+              "cornerRadius": 36,
+              "stroke": {
+                "thickness": 1,
+                "fill": "#C5BEB6"
+              },
+              "padding": 4,
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "QXDI9",
+                  "name": "tab1",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "#F7EFE7",
+                  "cornerRadius": 26,
+                  "layout": "vertical",
+                  "gap": 4,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "ellipse",
+                      "id": "HW2LE",
+                      "name": "tab1icon",
+                      "fill": "#6F6258",
+                      "width": 18,
+                      "height": 18
+                    },
+                    {
+                      "type": "text",
+                      "id": "y9CVt",
+                      "name": "tab1txt",
+                      "fill": "#6F6258",
+                      "content": "HOME",
+                      "fontFamily": "Geist",
+                      "fontSize": 10,
+                      "fontWeight": "600",
+                      "letterSpacing": 0.5
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "jLeBE",
+                  "name": "tab2",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "#CC8962",
+                  "cornerRadius": 26,
+                  "layout": "vertical",
+                  "gap": 4,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "ellipse",
+                      "id": "FKEYd",
+                      "name": "tab2icon",
+                      "fill": "#FFFFFF",
+                      "width": 18,
+                      "height": 18
+                    },
+                    {
+                      "type": "text",
+                      "id": "P4bLl",
+                      "name": "tab2txt",
+                      "fill": "#FFFFFF",
+                      "content": "MOODS",
+                      "fontFamily": "Geist",
+                      "fontSize": 10,
+                      "fontWeight": "600",
+                      "letterSpacing": 0.5
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "kpp4z",
+                  "name": "tab3",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "cornerRadius": 26,
+                  "layout": "vertical",
+                  "gap": 4,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "ellipse",
+                      "id": "bYNL1",
+                      "name": "tab3icon",
+                      "fill": "#6B6B6B",
+                      "width": 18,
+                      "height": 18
+                    },
+                    {
+                      "type": "text",
+                      "id": "853Lc",
+                      "name": "tab3txt",
+                      "fill": "#6F6258",
+                      "content": "STATS",
+                      "fontFamily": "Geist",
+                      "fontSize": 10,
+                      "fontWeight": "600",
+                      "letterSpacing": 0.5
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "18GsN",
+                  "name": "tab4",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "cornerRadius": 26,
+                  "layout": "vertical",
+                  "gap": 4,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "ellipse",
+                      "id": "PfSLn",
+                      "name": "tab4icon",
+                      "fill": "#6B6B6B",
+                      "width": 18,
+                      "height": 18
+                    },
+                    {
+                      "type": "text",
+                      "id": "iBSwX",
+                      "name": "tab4txt",
+                      "fill": "#6F6258",
+                      "content": "SETTINGS",
+                      "fontFamily": "Geist",
+                      "fontSize": 10,
+                      "fontWeight": "600",
+                      "letterSpacing": 0.5
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "Cmbgn",
+      "x": 2220,
+      "y": 60,
+      "name": "Daily Diary / Stats",
+      "clip": true,
+      "width": 390,
+      "height": 844,
+      "fill": "#F7EFE7",
+      "cornerRadius": 16,
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "y2FC8",
+          "name": "sStatus",
+          "width": "fill_container",
+          "height": 62,
+          "padding": [
+            0,
+            20
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "zWsb8",
+              "name": "time",
+              "fill": "#1A1A1A",
+              "content": "9:41",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "600"
+            },
+            {
+              "type": "frame",
+              "id": "Q6EIK",
+              "name": "statusIcons",
+              "gap": 8,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "ellipse",
+                  "id": "R4oHi",
+                  "name": "sig",
+                  "fill": "#6B6B6B",
+                  "width": 8,
+                  "height": 8
+                },
+                {
+                  "type": "ellipse",
+                  "id": "emSMy",
+                  "name": "net",
+                  "fill": "#6B6B6B",
+                  "width": 8,
+                  "height": 8
+                },
+                {
+                  "type": "rectangle",
+                  "cornerRadius": 3,
+                  "id": "UxWKd",
+                  "name": "bat",
+                  "fill": "#6B6B6B",
+                  "width": 20,
+                  "height": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Py6mc",
+          "name": "sContent",
+          "width": "fill_container",
+          "height": "fill_container",
+          "fill": "#F7EFE7",
+          "layout": "vertical",
+          "gap": 20,
+          "padding": 20,
+          "children": [
+            {
+              "type": "frame",
+              "id": "lNCGx",
+              "name": "sHeader",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "ESXY5",
+                  "name": "sTitle",
+                  "fill": "#1A1A1A",
+                  "content": "Stats",
+                  "fontFamily": "Geist",
+                  "fontSize": 28,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "D67VG",
+                  "name": "sSub",
+                  "fill": "#6F6258",
+                  "content": "Your mood trends",
+                  "fontFamily": "Geist",
+                  "fontSize": 14,
+                  "fontWeight": "500"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ftesY",
+              "name": "summaryCard",
+              "width": "fill_container",
+              "fill": "#D6C8BB",
+              "cornerRadius": 16,
+              "padding": 16,
+              "justifyContent": "space_between",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "nJKJc",
+                  "name": "sum1",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "BN62G",
+                      "name": "sum1Label",
+                      "fill": "#6F6258",
+                      "content": "Entries",
+                      "fontFamily": "Geist",
+                      "fontSize": 12,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "rUGGA",
+                      "name": "sum1Val",
+                      "fill": "#1A1A1A",
+                      "content": "31",
+                      "fontFamily": "Geist Mono",
+                      "fontSize": 24,
+                      "fontWeight": "700"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "UaPje",
+                  "name": "sum2",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "alignItems": "end",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "GvIf3",
+                      "name": "sum2Label",
+                      "fill": "#6F6258",
+                      "content": "Best mood",
+                      "fontFamily": "Geist",
+                      "fontSize": 12,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "HBcyT",
+                      "name": "sum2Val",
+                      "fill": "#CC8962",
+                      "content": "Calm",
+                      "fontFamily": "Geist",
+                      "fontSize": 20,
+                      "fontWeight": "700"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "lxOwp",
+              "name": "chartCard",
+              "width": "fill_container",
+              "fill": "#D6C8BB",
+              "cornerRadius": 16,
+              "layout": "vertical",
+              "gap": 12,
+              "padding": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "kE99o",
+                  "name": "chartTitle",
+                  "fill": "#1A1A1A",
+                  "content": "Weekly mood intensity",
+                  "fontFamily": "Geist",
+                  "fontSize": 14,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "frame",
+                  "id": "eRsbN",
+                  "name": "chartWrap",
+                  "width": "fill_container",
+                  "height": 160,
+                  "justifyContent": "space_between",
+                  "alignItems": "end",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "MQjMP",
+                      "name": "b1",
+                      "width": 36,
+                      "height": 130,
+                      "layout": "vertical",
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": [
+                            8,
+                            8,
+                            0,
+                            0
+                          ],
+                          "id": "chrMF",
+                          "name": "b1Fill",
+                          "fill": "#CC8962",
+                          "width": "fill_container",
+                          "height": 88
+                        },
+                        {
+                          "type": "text",
+                          "id": "A0Zpp",
+                          "name": "b1Lbl",
+                          "fill": "#6F6258",
+                          "content": "M",
+                          "fontFamily": "Geist Mono",
+                          "fontSize": 11,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "0r8Ou",
+                      "name": "b2",
+                      "width": 36,
+                      "height": 130,
+                      "layout": "vertical",
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": [
+                            8,
+                            8,
+                            0,
+                            0
+                          ],
+                          "id": "kxLAx",
+                          "name": "b2Fill",
+                          "fill": "#EFCB9B",
+                          "width": "fill_container",
+                          "height": 60
+                        },
+                        {
+                          "type": "text",
+                          "id": "fjnt2",
+                          "name": "b2Lbl",
+                          "fill": "#6F6258",
+                          "content": "T",
+                          "fontFamily": "Geist Mono",
+                          "fontSize": 11,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "uoRUk",
+                      "name": "b3",
+                      "width": 36,
+                      "height": 130,
+                      "layout": "vertical",
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": [
+                            8,
+                            8,
+                            0,
+                            0
+                          ],
+                          "id": "VP9J5",
+                          "name": "b3Fill",
+                          "fill": "#E4C3CC",
+                          "width": "fill_container",
+                          "height": 102
+                        },
+                        {
+                          "type": "text",
+                          "id": "B0v8H",
+                          "name": "b3Lbl",
+                          "fill": "#6F6258",
+                          "content": "W",
+                          "fontFamily": "Geist Mono",
+                          "fontSize": 11,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ahGVl",
+                      "name": "b4",
+                      "width": 36,
+                      "height": 130,
+                      "layout": "vertical",
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": [
+                            8,
+                            8,
+                            0,
+                            0
+                          ],
+                          "id": "84rVr",
+                          "name": "b4Fill",
+                          "fill": "#E2DCCF",
+                          "width": "fill_container",
+                          "height": 74
+                        },
+                        {
+                          "type": "text",
+                          "id": "XvHkw",
+                          "name": "b4Lbl",
+                          "fill": "#6F6258",
+                          "content": "T",
+                          "fontFamily": "Geist Mono",
+                          "fontSize": 11,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "han8M",
+                      "name": "b5",
+                      "width": 36,
+                      "height": 130,
+                      "layout": "vertical",
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": [
+                            8,
+                            8,
+                            0,
+                            0
+                          ],
+                          "id": "ymV3d",
+                          "name": "b5Fill",
+                          "fill": "#C8D8C2",
+                          "width": "fill_container",
+                          "height": 112
+                        },
+                        {
+                          "type": "text",
+                          "id": "cwdc8",
+                          "name": "b5Lbl",
+                          "fill": "#6F6258",
+                          "content": "F",
+                          "fontFamily": "Geist Mono",
+                          "fontSize": 11,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ldMHB",
+                      "name": "b6",
+                      "width": 36,
+                      "height": 130,
+                      "layout": "vertical",
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": [
+                            8,
+                            8,
+                            0,
+                            0
+                          ],
+                          "id": "iYe7T",
+                          "name": "b6Fill",
+                          "fill": "#EFCB9B",
+                          "width": "fill_container",
+                          "height": 64
+                        },
+                        {
+                          "type": "text",
+                          "id": "OQdzk",
+                          "name": "b6Lbl",
+                          "fill": "#6F6258",
+                          "content": "S",
+                          "fontFamily": "Geist Mono",
+                          "fontSize": 11,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "BhrPp",
+                      "name": "b7",
+                      "width": 36,
+                      "height": 130,
+                      "layout": "vertical",
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": [
+                            8,
+                            8,
+                            0,
+                            0
+                          ],
+                          "id": "VgBLG",
+                          "name": "b7Fill",
+                          "fill": "#E4C3CC",
+                          "width": "fill_container",
+                          "height": 96
+                        },
+                        {
+                          "type": "text",
+                          "id": "AhQRg",
+                          "name": "b7Lbl",
+                          "fill": "#6F6258",
+                          "content": "S",
+                          "fontFamily": "Geist Mono",
+                          "fontSize": 11,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "srBFj",
+              "name": "breakdownCard",
+              "width": "fill_container",
+              "fill": "#D6C8BB",
+              "cornerRadius": 16,
+              "layout": "vertical",
+              "gap": 10,
+              "padding": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "a7iwG",
+                  "name": "breakTitle",
+                  "fill": "#1A1A1A",
+                  "content": "Mood breakdown",
+                  "fontFamily": "Geist",
+                  "fontSize": 14,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "frame",
+                  "id": "7VsRm",
+                  "name": "row1",
+                  "width": "fill_container",
+                  "justifyContent": "space_between",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ueh8O",
+                      "name": "r1Mood",
+                      "fill": "#4C433D",
+                      "content": "Calm",
+                      "fontFamily": "Geist",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "rxQUh",
+                      "name": "r1Pct",
+                      "fill": "#CC8962",
+                      "content": "42%",
+                      "fontFamily": "Geist Mono",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "wMiVA",
+                  "name": "row2",
+                  "width": "fill_container",
+                  "justifyContent": "space_between",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "FMG2Z",
+                      "name": "r2Mood",
+                      "fill": "#4C433D",
+                      "content": "Energetic",
+                      "fontFamily": "Geist",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "6xs2a",
+                      "name": "r2Pct",
+                      "fill": "#CC8962",
+                      "content": "28%",
+                      "fontFamily": "Geist Mono",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "OZysA",
+                  "name": "row3",
+                  "width": "fill_container",
+                  "justifyContent": "space_between",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "2xrXG",
+                      "name": "r3Mood",
+                      "fill": "#4C433D",
+                      "content": "Reflective",
+                      "fontFamily": "Geist",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "GXlD6",
+                      "name": "r3Pct",
+                      "fill": "#CC8962",
+                      "content": "30%",
+                      "fontFamily": "Geist Mono",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "27TnA",
+          "name": "statsBottom",
+          "width": "fill_container",
+          "height": 95,
+          "fill": "#F7EFE7",
+          "padding": [
+            12,
+            21,
+            21,
+            21
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "QN5qa",
+              "name": "tabPill",
+              "width": "fill_container",
+              "height": 62,
+              "fill": "#F7EFE7",
+              "cornerRadius": 36,
+              "stroke": {
+                "thickness": 1,
+                "fill": "#C5BEB6"
+              },
+              "padding": 4,
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "PZ3e5",
+                  "name": "tab1",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "#F7EFE7",
+                  "cornerRadius": 26,
+                  "layout": "vertical",
+                  "gap": 4,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "ellipse",
+                      "id": "blXD5",
+                      "name": "tab1icon",
+                      "fill": "#6F6258",
+                      "width": 18,
+                      "height": 18
+                    },
+                    {
+                      "type": "text",
+                      "id": "SP6L4",
+                      "name": "tab1txt",
+                      "fill": "#6F6258",
+                      "content": "HOME",
+                      "fontFamily": "Geist",
+                      "fontSize": 10,
+                      "fontWeight": "600",
+                      "letterSpacing": 0.5
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "nJ7Vo",
+                  "name": "tab2",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "cornerRadius": 26,
+                  "layout": "vertical",
+                  "gap": 4,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "ellipse",
+                      "id": "CifpG",
+                      "name": "tab2icon",
+                      "fill": "#6B6B6B",
+                      "width": 18,
+                      "height": 18
+                    },
+                    {
+                      "type": "text",
+                      "id": "mTl0F",
+                      "name": "tab2txt",
+                      "fill": "#6F6258",
+                      "content": "MOODS",
+                      "fontFamily": "Geist",
+                      "fontSize": 10,
+                      "fontWeight": "600",
+                      "letterSpacing": 0.5
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "XkVDJ",
+                  "name": "tab3",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "#CC8962",
+                  "cornerRadius": 26,
+                  "layout": "vertical",
+                  "gap": 4,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "ellipse",
+                      "id": "jLaEQ",
+                      "name": "tab3icon",
+                      "fill": "#FFFFFF",
+                      "width": 18,
+                      "height": 18
+                    },
+                    {
+                      "type": "text",
+                      "id": "DFHKn",
+                      "name": "tab3txt",
+                      "fill": "#FFFFFF",
+                      "content": "STATS",
+                      "fontFamily": "Geist",
+                      "fontSize": 10,
+                      "fontWeight": "600",
+                      "letterSpacing": 0.5
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "JobHW",
+                  "name": "tab4",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "cornerRadius": 26,
+                  "layout": "vertical",
+                  "gap": 4,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "ellipse",
+                      "id": "p1iGy",
+                      "name": "tab4icon",
+                      "fill": "#6B6B6B",
+                      "width": 18,
+                      "height": 18
+                    },
+                    {
+                      "type": "text",
+                      "id": "0juRk",
+                      "name": "tab4txt",
+                      "fill": "#6F6258",
+                      "content": "SETTINGS",
+                      "fontFamily": "Geist",
+                      "fontSize": 10,
+                      "fontWeight": "600",
+                      "letterSpacing": 0.5
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "b2DGY",
+      "x": 2660,
+      "y": 60,
+      "name": "Daily Diary / Settings",
+      "clip": true,
+      "width": 390,
+      "height": 844,
+      "fill": "#F7EFE7",
+      "cornerRadius": 16,
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "OrzLy",
+          "name": "setStatus",
+          "width": "fill_container",
+          "height": 62,
+          "padding": [
+            0,
+            20
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "LW1aE",
+              "name": "time",
+              "fill": "#1A1A1A",
+              "content": "9:41",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "600"
+            },
+            {
+              "type": "frame",
+              "id": "Ird8h",
+              "name": "statusIcons",
+              "gap": 8,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "ellipse",
+                  "id": "JFYnr",
+                  "name": "sig",
+                  "fill": "#6B6B6B",
+                  "width": 8,
+                  "height": 8
+                },
+                {
+                  "type": "ellipse",
+                  "id": "v9drZ",
+                  "name": "net",
+                  "fill": "#6B6B6B",
+                  "width": 8,
+                  "height": 8
+                },
+                {
+                  "type": "rectangle",
+                  "cornerRadius": 3,
+                  "id": "wySeH",
+                  "name": "bat",
+                  "fill": "#6B6B6B",
+                  "width": 20,
+                  "height": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "fOiWl",
+          "name": "setContent",
+          "width": "fill_container",
+          "height": "fill_container",
+          "fill": "#F7EFE7",
+          "layout": "vertical",
+          "gap": 20,
+          "padding": 20,
+          "children": [
+            {
+              "type": "frame",
+              "id": "ol9Kx",
+              "name": "setHeader",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "qL9MV",
+                  "name": "setTitle",
+                  "fill": "#1A1A1A",
+                  "content": "Settings",
+                  "fontFamily": "Geist",
+                  "fontSize": 28,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "nhW81",
+                  "name": "setSub",
+                  "fill": "#6F6258",
+                  "content": "Manage your account",
+                  "fontFamily": "Geist",
+                  "fontSize": 14,
+                  "fontWeight": "500"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "bh41r",
+              "name": "accountCard",
+              "width": "fill_container",
+              "fill": "#D6C8BB",
+              "cornerRadius": 16,
+              "layout": "vertical",
+              "gap": 12,
+              "padding": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "Y1jOB",
+                  "name": "accountTitle",
+                  "fill": "#1A1A1A",
+                  "content": "Account",
+                  "fontFamily": "Geist",
+                  "fontSize": 14,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "frame",
+                  "id": "OSdzV",
+                  "name": "accRow",
+                  "width": "fill_container",
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "6wGV1",
+                      "name": "profile",
+                      "gap": 10,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "5dYLz",
+                          "name": "avatar",
+                          "fill": "#E4C3CC",
+                          "width": 42,
+                          "height": 42
+                        },
+                        {
+                          "type": "frame",
+                          "id": "v21iy",
+                          "name": "nameMail",
+                          "layout": "vertical",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "O8VKq",
+                              "name": "name",
+                              "fill": "#1A1A1A",
+                              "content": "Linh Tran",
+                              "fontFamily": "Geist",
+                              "fontSize": 14,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "t5rPT",
+                              "name": "mail",
+                              "fill": "#6F6258",
+                              "content": "linh@dailydiary.app",
+                              "fontFamily": "Geist",
+                              "fontSize": 12,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "EX45C",
+                      "name": "edit",
+                      "fill": "#CC8962",
+                      "cornerRadius": 9999,
+                      "padding": [
+                        8,
+                        12
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "5uw9L",
+                          "name": "editTxt",
+                          "fill": "#FFFFFF",
+                          "content": "Edit",
+                          "fontFamily": "Geist",
+                          "fontSize": 12,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ayZEG",
+              "name": "langCard",
+              "width": "fill_container",
+              "fill": "#D6C8BB",
+              "cornerRadius": 16,
+              "layout": "vertical",
+              "gap": 12,
+              "padding": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "p0SJf",
+                  "name": "langTitle",
+                  "fill": "#1A1A1A",
+                  "content": "Language",
+                  "fontFamily": "Geist",
+                  "fontSize": 14,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "frame",
+                  "id": "ZK153",
+                  "name": "langList",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "sBONX",
+                      "name": "lang1",
+                      "width": "fill_container",
+                      "fill": "#F7EFE7",
+                      "cornerRadius": 12,
+                      "padding": [
+                        10,
+                        12
+                      ],
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "KxbWo",
+                          "name": "lang1Txt",
+                          "fill": "#4C433D",
+                          "content": "English",
+                          "fontFamily": "Geist",
+                          "fontSize": 13,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "ellipse",
+                          "id": "JDzh1",
+                          "name": "lang1Dot",
+                          "fill": "#CC8962",
+                          "width": 12,
+                          "height": 12
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "eh5Pk",
+                      "name": "lang2",
+                      "width": "fill_container",
+                      "fill": "#F7EFE7",
+                      "cornerRadius": 12,
+                      "padding": [
+                        10,
+                        12
+                      ],
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "TDPH2",
+                          "name": "lang2Txt",
+                          "fill": "#4C433D",
+                          "content": "Tiếng Việt",
+                          "fontFamily": "Geist",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "ellipse",
+                          "id": "v2aRI",
+                          "name": "lang2Dot",
+                          "fill": "#E2DCCF",
+                          "width": 12,
+                          "height": 12
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "8t1qn",
+                      "name": "lang3",
+                      "width": "fill_container",
+                      "fill": "#F7EFE7",
+                      "cornerRadius": 12,
+                      "padding": [
+                        10,
+                        12
+                      ],
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "eMb0J",
+                          "name": "lang3Txt",
+                          "fill": "#4C433D",
+                          "content": "日本語",
+                          "fontFamily": "Geist",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "ellipse",
+                          "id": "5Rpms",
+                          "name": "lang3Dot",
+                          "fill": "#E2DCCF",
+                          "width": 12,
+                          "height": 12
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "e5H4p",
+              "name": "moreCard",
+              "width": "fill_container",
+              "fill": "#D6C8BB",
+              "cornerRadius": 16,
+              "layout": "vertical",
+              "gap": 10,
+              "padding": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "Y97la",
+                  "name": "moreTitle",
+                  "fill": "#1A1A1A",
+                  "content": "Preferences",
+                  "fontFamily": "Geist",
+                  "fontSize": 14,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "frame",
+                  "id": "SLPOC",
+                  "name": "pref1",
+                  "width": "fill_container",
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "owyUj",
+                      "name": "pref1Txt",
+                      "fill": "#4C433D",
+                      "content": "Notifications",
+                      "fontFamily": "Geist",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Mneyc",
+                      "name": "pref1Val",
+                      "fill": "#CC8962",
+                      "content": "On",
+                      "fontFamily": "Geist",
+                      "fontSize": 12,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "p9gxo",
+                  "name": "pref2",
+                  "width": "fill_container",
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "FF9Rl",
+                      "name": "pref2Txt",
+                      "fill": "#4C433D",
+                      "content": "Data export",
+                      "fontFamily": "Geist",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "gGAeD",
+                      "name": "pref2Val",
+                      "fill": "#CC8962",
+                      "content": "Weekly",
+                      "fontFamily": "Geist",
+                      "fontSize": 12,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ozFbn",
+              "name": "logout",
+              "width": "fill_container",
+              "height": 50,
+              "fill": "#CC8962",
+              "cornerRadius": 9999,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "iw9u0",
+                  "name": "logoutTxt",
+                  "fill": "#FFFFFF",
+                  "content": "Log Out",
+                  "fontFamily": "Geist",
+                  "fontSize": 14,
+                  "fontWeight": "600"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "JPMBi",
+          "name": "setBottom",
+          "width": "fill_container",
+          "height": 95,
+          "fill": "#F7EFE7",
+          "padding": [
+            12,
+            21,
+            21,
+            21
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "3pNKA",
+              "name": "tabPill",
+              "width": "fill_container",
+              "height": 62,
+              "fill": "#F7EFE7",
+              "cornerRadius": 36,
+              "stroke": {
+                "thickness": 1,
+                "fill": "#C5BEB6"
+              },
+              "padding": 4,
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "QLwT9",
+                  "name": "tab1",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "#F7EFE7",
+                  "cornerRadius": 26,
+                  "layout": "vertical",
+                  "gap": 4,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "ellipse",
+                      "id": "HQqez",
+                      "name": "tab1icon",
+                      "fill": "#6F6258",
+                      "width": 18,
+                      "height": 18
+                    },
+                    {
+                      "type": "text",
+                      "id": "8LHTW",
+                      "name": "tab1txt",
+                      "fill": "#6F6258",
+                      "content": "HOME",
+                      "fontFamily": "Geist",
+                      "fontSize": 10,
+                      "fontWeight": "600",
+                      "letterSpacing": 0.5
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "kBhwM",
+                  "name": "tab2",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "cornerRadius": 26,
+                  "layout": "vertical",
+                  "gap": 4,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "ellipse",
+                      "id": "hJ82z",
+                      "name": "tab2icon",
+                      "fill": "#6B6B6B",
+                      "width": 18,
+                      "height": 18
+                    },
+                    {
+                      "type": "text",
+                      "id": "XMe4n",
+                      "name": "tab2txt",
+                      "fill": "#6F6258",
+                      "content": "MOODS",
+                      "fontFamily": "Geist",
+                      "fontSize": 10,
+                      "fontWeight": "600",
+                      "letterSpacing": 0.5
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "dTxiB",
+                  "name": "tab3",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "cornerRadius": 26,
+                  "layout": "vertical",
+                  "gap": 4,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "ellipse",
+                      "id": "ZOWS0",
+                      "name": "tab3icon",
+                      "fill": "#6B6B6B",
+                      "width": 18,
+                      "height": 18
+                    },
+                    {
+                      "type": "text",
+                      "id": "bTup1",
+                      "name": "tab3txt",
+                      "fill": "#6F6258",
+                      "content": "STATS",
+                      "fontFamily": "Geist",
+                      "fontSize": 10,
+                      "fontWeight": "600",
+                      "letterSpacing": 0.5
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "KJm8J",
+                  "name": "tab4",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "#CC8962",
+                  "cornerRadius": 26,
+                  "layout": "vertical",
+                  "gap": 4,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "ellipse",
+                      "id": "Ut3dE",
+                      "name": "tab4icon",
+                      "fill": "#FFFFFF",
+                      "width": 18,
+                      "height": 18
+                    },
+                    {
+                      "type": "text",
+                      "id": "F4cai",
+                      "name": "tab4txt",
+                      "fill": "#FFFFFF",
+                      "content": "SETTINGS",
+                      "fontFamily": "Geist",
+                      "fontSize": 10,
+                      "fontWeight": "600",
+                      "letterSpacing": 0.5
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "YeBpe",
+      "x": 3100,
+      "y": 60,
+      "name": "Daily Diary / Login",
+      "clip": true,
+      "width": 390,
+      "height": 844,
+      "fill": "#F7EFE7",
+      "cornerRadius": 16,
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "ZBds2",
+          "name": "lStatus",
+          "width": "fill_container",
+          "height": 62,
+          "padding": [
+            0,
+            20
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "zwhBt",
+              "name": "time",
+              "fill": "#1A1A1A",
+              "content": "9:41",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "600"
+            },
+            {
+              "type": "frame",
+              "id": "KvlT6",
+              "name": "statusIcons",
+              "gap": 8,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "ellipse",
+                  "id": "cEmdj",
+                  "name": "sig",
+                  "fill": "#6B6B6B",
+                  "width": 8,
+                  "height": 8
+                },
+                {
+                  "type": "ellipse",
+                  "id": "vkUfW",
+                  "name": "net",
+                  "fill": "#6B6B6B",
+                  "width": 8,
+                  "height": 8
+                },
+                {
+                  "type": "rectangle",
+                  "cornerRadius": 3,
+                  "id": "UEYmr",
+                  "name": "bat",
+                  "fill": "#6B6B6B",
+                  "width": 20,
+                  "height": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "gt6Ae",
+          "name": "lContent",
+          "width": "fill_container",
+          "height": "fill_container",
+          "fill": "#F7EFE7",
+          "layout": "vertical",
+          "gap": 20,
+          "padding": [
+            40,
+            20,
+            20,
+            20
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "qmlT3",
+              "name": "brand",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 8,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "ellipse",
+                  "id": "7Y47X",
+                  "name": "brandDot",
+                  "fill": "#CC8962",
+                  "width": 52,
+                  "height": 52
+                },
+                {
+                  "type": "text",
+                  "id": "tt7rX",
+                  "name": "brandTitle",
+                  "fill": "#1A1A1A",
+                  "content": "Daily Diary",
+                  "fontFamily": "Geist",
+                  "fontSize": 32,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "Hac90",
+                  "name": "brandSub",
+                  "fill": "#6F6258",
+                  "content": "A softer way to journal",
+                  "fontFamily": "Geist",
+                  "fontSize": 14,
+                  "fontWeight": "500"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "AbUc9",
+              "name": "loginCard",
+              "width": "fill_container",
+              "fill": "#D6C8BB",
+              "cornerRadius": 16,
+              "layout": "vertical",
+              "gap": 14,
+              "padding": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "shGWn",
+                  "name": "loginTitle",
+                  "fill": "#1A1A1A",
+                  "content": "Login",
+                  "fontFamily": "Geist",
+                  "fontSize": 18,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "frame",
+                  "id": "zl3pW",
+                  "name": "field1",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ILMCt",
+                      "name": "field1Lbl",
+                      "fill": "#4C433D",
+                      "content": "Email",
+                      "fontFamily": "Geist",
+                      "fontSize": 12,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "1NyYG",
+                      "name": "field1Input",
+                      "width": "fill_container",
+                      "height": 44,
+                      "fill": "#F7EFE7",
+                      "cornerRadius": 10,
+                      "padding": [
+                        0,
+                        12
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "MvOLr",
+                          "name": "field1Txt",
+                          "fill": "#6F6258",
+                          "content": "you@example.com",
+                          "fontFamily": "Geist",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "FImom",
+                  "name": "field2",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "LCQXx",
+                      "name": "field2Lbl",
+                      "fill": "#4C433D",
+                      "content": "Password",
+                      "fontFamily": "Geist",
+                      "fontSize": 12,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "t1oQE",
+                      "name": "field2Input",
+                      "width": "fill_container",
+                      "height": 44,
+                      "fill": "#F7EFE7",
+                      "cornerRadius": 10,
+                      "padding": [
+                        0,
+                        12
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "PPpyN",
+                          "name": "field2Txt",
+                          "fill": "#6F6258",
+                          "content": "••••••••",
+                          "fontFamily": "Geist",
+                          "fontSize": 13,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ZvNRc",
+                  "name": "loginBtn",
+                  "width": "fill_container",
+                  "height": 50,
+                  "fill": "#CC8962",
+                  "cornerRadius": 9999,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "xWiH2",
+                      "name": "loginBtnTxt",
+                      "fill": "#FFFFFF",
+                      "content": "Continue",
+                      "fontFamily": "Geist",
+                      "fontSize": 14,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "idK9N",
+                  "name": "auxRow",
+                  "width": "fill_container",
+                  "justifyContent": "space_between",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "drTFr",
+                      "name": "forgot",
+                      "fill": "#6F6258",
+                      "content": "Forgot password",
+                      "fontFamily": "Geist",
+                      "fontSize": 12,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "dB4a2",
+                      "name": "signup",
+                      "fill": "#CC8962",
+                      "content": "Create account",
+                      "fontFamily": "Geist",
+                      "fontSize": 12,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "rMSIA",
+              "name": "social",
+              "width": "fill_container",
+              "fill": "#D6C8BB",
+              "cornerRadius": 16,
+              "layout": "vertical",
+              "gap": 10,
+              "padding": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "ba1T1",
+                  "name": "socialTitle",
+                  "fill": "#4C433D",
+                  "content": "Or continue with",
+                  "fontFamily": "Geist",
+                  "fontSize": 12,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "frame",
+                  "id": "MczAZ",
+                  "name": "socialRow",
+                  "width": "fill_container",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "aiEAP",
+                      "name": "google",
+                      "width": "fill_container",
+                      "height": 42,
+                      "fill": "#F7EFE7",
+                      "cornerRadius": 9999,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "jClF1",
+                          "name": "googleTxt",
+                          "fill": "#4C433D",
+                          "content": "Google",
+                          "fontFamily": "Geist",
+                          "fontSize": 13,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "qbuHd",
+                      "name": "apple",
+                      "width": "fill_container",
+                      "height": 42,
+                      "fill": "#F7EFE7",
+                      "cornerRadius": 9999,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "hyzWg",
+                          "name": "appleTxt",
+                          "fill": "#4C433D",
+                          "content": "Apple",
+                          "fontFamily": "Geist",
+                          "fontSize": 13,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "ul1gs",
+              "name": "legal",
+              "fill": "#6F6258",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "By continuing, you agree to the Terms and Privacy Policy.",
+              "lineHeight": 1.4,
+              "fontFamily": "Geist",
+              "fontSize": 11,
+              "fontWeight": "500"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
